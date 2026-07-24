@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Abdullah Kaif | Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,6 +41,14 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
+            <div class="menu-toggle">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
             <a href="#contact" class="hire-btn">Hire Me</a>
 
         </nav>
@@ -56,7 +65,10 @@
 
                 <h1>Abdullah <span>Kaif</span></h1>
 
-                <h3>Cyber Security Student | WordPress Developer | SEO Specialist</h3>
+                <h3>
+                    <span id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </h3>
 
                 <p class="hero-description">
                     I build responsive, SEO-friendly websites and continuously
@@ -97,13 +109,16 @@
         <div class="stats-container">
 
             <div class="stat-card">
-                <h2>10+</h2>
+                <h3 class="counter" data-target="10">0</h3>
                 <p>Websites Built</p>
             </div>
 
             <div class="stat-card">
-                <h2>10+</h2>
+
+                <h3 class="counter" data-target="10">0</h3>
+
                 <p>Projects Completed</p>
+
             </div>
 
             <div class="stat-card">
@@ -124,7 +139,7 @@
      ABOUT SECTION
 ========================== -->
 
-    <section id="about">
+    <section id="about" class="hidden">
 
         <div class="about-container">
 
@@ -188,7 +203,7 @@
      SKILLS SECTION
 ========================== -->
 
-    <section id="skills">
+    <section id="skills" class="hidden">
 
         <div class="skills-header">
             <h2>My Skills</h2>
@@ -270,7 +285,7 @@
      PROJECTS SECTION
      ========================== -->
 
-    <section id="projects">
+    <section id="projects" class="hidden">
 
         <div class="projects-header">
 
@@ -401,7 +416,7 @@
      SERVICES SECTION
 ========================== -->
 
-    <section id="services">
+    <section id="services" class="hidden">
 
         <div class="services-header">
             <h2>My Services</h2>
@@ -452,7 +467,7 @@
      CONTACT SECTION
 ========================== -->
 
-    <section id="contact">
+    <section id="contact" class="hidden">
 
         <div class="contact-header">
 
@@ -513,6 +528,20 @@
 
         </div>
 
+        <form id="contact-form">
+
+            <input type="text" name="from_name" placeholder="Your Name" required>
+
+            <input type="email" name="from_email" placeholder="Your Email" required>
+
+            <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+
+            <button type="submit" class="btn-primary">
+                Send Message
+            </button>
+
+        </form>
+
     </section>
 
     <footer>
@@ -552,7 +581,14 @@
 
     </footer>
 
+    <button id="backToTop">
+        ↑
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="script.js"></script>
+
+
 
 </body>
 
